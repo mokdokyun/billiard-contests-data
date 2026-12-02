@@ -1,0 +1,57 @@
+name: Sync Billiard Contests JSON
+
+on:
+  schedule:
+    # 매시간 정각 자동 동기화 (Google Apps Script 동시접속 제한 회피)
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch and validate contests JSON from Google Sheet Web App
+        env:
+          CONTEST_SHEET_API_URL: ${{ secrets.CONTEST_SHEET_API_URL }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request
+
+          url = (os.environ.get("CONTEST_SHEET_API_URL") or "").strip()
+          if not url:
+              print("ERROR: CONTEST_SHEET_API_URL secret is not set.", file=sys.stderr)
+              sys.exit(1)
+
+          req = urllib.request.Request(url, headers={"User-Agent": "BilliardContestsSync/1.0"})
+          with urllib.request.urlopen(req, timeout=25) as resp:
+              raw = resp.read().decode("utf-8")
+
+          parsed = json.loads(raw)
+          if parsed.get("status") != "success" or not isinstance(parsed.get("data"), list):
+              print("ERROR: Unexpected JSON payload, aborting overwrite.", file=sys.stderr)
+              sys.exit(1)
+
+          with open("contests.json", "w", encoding="utf-8") as f:
+              json.dump(parsed, f, ensure_ascii=False, indent=2)
+              f.write("\n")
+
+          print(f"Validated {len(parsed['data'])} active contests.")
+          PY
+
+      - name: Commit and push only if contests.json changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- contests.json; then
+            echo "No changes to contests.json"
+            exit 0
+          fi
+          git add contests.json
+          git commit -m "Update contests.json from Google Sheet"
+          git push

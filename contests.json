@@ -1,0 +1,45 @@
+{
+  "status": "success",
+  "count": 2,
+  "updated_at": "2026-12-02 10:29:41",
+  "data": [
+    {
+      "id": "2",
+      "status": "Y",
+      "naver_url": "https://cafe.naver.com/ArticleRead.nhn?clubid=24485008&articleid=123457",
+      "apply_url": "https://cafe.naver.com/ArticleRead.nhn?clubid=24485008&articleid=123457",
+      "title": "제8회 동호인 4구 친선 페스티벌",
+      "schedule": "2026.12.05(토) 13:00",
+      "venue": "이노당구클럽",
+      "sido": "경기",
+      "sigungu": "수원시",
+      "game_type": "4b",
+      "min_handicap": 300,
+      "max_handicap": 500,
+      "entry_fee": "20000원",
+      "start_date": "2026-12-05",
+      "poster_url": "",
+      "content": "[대회 요강] 수원 지역 4구 동호인 친선전. 선착순 48명 모집.",
+      "created_at": "2026-12-02 09:30"
+    },
+    {
+      "id": "1",
+      "status": "Y",
+      "naver_url": "https://cafe.naver.com/ArticleRead.nhn?clubid=24485008&articleid=123456",
+      "apply_url": "https://cafe.naver.com/ArticleRead.nhn?clubid=24485008&articleid=123456",
+      "title": "제15회 전국 3쿠션 동호인 당구 페스티벌",
+      "schedule": "2026.12.06(일) 10:00",
+      "venue": "알파24시당구클럽",
+      "sido": "서울",
+      "sigungu": "강남구",
+      "game_type": "3c_big",
+      "min_handicap": 18,
+      "max_handicap": 28,
+      "entry_fee": "30000원",
+      "start_date": "2026-12-06",
+      "poster_url": "",
+      "content": "[대회 요강] 전국 3쿠션 남녀 동호인 대상 예선 리그 후 16강 본선 토너먼트 진행.",
+      "created_at": "2026-12-02 09:00"
+    }
+  ]
+}

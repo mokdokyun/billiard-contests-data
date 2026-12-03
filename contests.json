@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 15,
-  "updated_at": "2026-12-03 08:39:18",
+  "count": 16,
+  "updated_at": "2026-12-03 13:20:36",
   "data": [
     {
       "id": "5",
@@ -78,6 +78,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 12월12일 토요일  야간9시경기  52점Kㅡ더블 갠빼이 32강대회 JMB배\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-02 19:43"
+    },
+    {
+      "id": "16",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1987952",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1987952",
+      "title": "[당구대회] 잔여자리 10자리 남았습니다 서둘러주세요 12월12일 토요일 야간9시경기 52점Kㅡ더블 갠빼이 32강대회 JMB배",
+      "schedule": "12월12일 토요일 야간9시경기 52점K",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-12",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 잔여자리 10자리 남았습니다 서둘러주세요 12월12일 토요일 야간9시경기 52점Kㅡ더블 갠빼이 32강대회 JMB배\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-03 00:31"
     },
     {
       "id": "14",

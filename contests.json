@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 21,
-  "updated_at": "2026-12-04 12:20:37",
+  "count": 22,
+  "updated_at": "2026-12-04 18:20:37",
   "data": [
     {
       "id": "5",
@@ -401,6 +401,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] ☆칼새빌리아드 대림점 개인전 28점이하 3쿠션 개인전대회 (48강)☆\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-04 11:26"
+    },
+    {
+      "id": "22",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1988851",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1988851",
+      "title": "[당구대회] ~제1회 행신 옵티머스 캐롬 54점이하 스카치 총상금800만원이상 ~",
+      "schedule": "",
+      "venue": "",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] ~제1회 행신 옵티머스 캐롬 54점이하 스카치 총상금800만원이상 ~\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-04 18:15"
     }
   ]
 }

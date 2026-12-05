@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 23,
-  "updated_at": "2026-12-05 12:15:21",
+  "count": 24,
+  "updated_at": "2026-12-05 14:20:36",
   "data": [
     {
       "id": "5",
@@ -97,6 +97,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 잔여자리 10자리 남았습니다 서둘러주세요 12월12일 토요일 야간9시경기 52점Kㅡ더블 갠빼이 32강대회 JMB배\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-03 00:31"
+    },
+    {
+      "id": "24",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1989165",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1989165",
+      "title": "2026년 제13회 부천 챔프 이야기 ( 20~25점 ) 64강 대회( 12월 18일 금요일 야간 20시 )",
+      "schedule": "12월 18일 금요일 야간 20시",
+      "venue": "",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-18",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 2026년 제13회 부천 챔프 이야기 ( 20~25점 ) 64강 대회( 12월 18일 금요일 야간 20시 )\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-05 13:39"
     },
     {
       "id": "14",

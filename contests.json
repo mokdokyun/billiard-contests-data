@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 33,
-  "updated_at": "2026-12-07 13:20:40",
+  "count": 35,
+  "updated_at": "2026-12-07 14:20:36",
   "data": [
     {
       "id": "5",
@@ -346,6 +346,25 @@
       "created_at": "2026-12-04 01:49"
     },
     {
+      "id": "35",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990172",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990172",
+      "title": "[대회 공지] 12월27일(일) 김포페리빌리어드클럽 23점 이하 3쿠션 개인전(2점제)",
+      "schedule": "2026.12.27(일)",
+      "venue": "김포페리빌리어드클럽",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-27",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 12월27일(일) 김포페리빌리어드클럽 23점 이하 3쿠션 개인전(2점제)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-07 13:57"
+    },
+    {
       "id": "3",
       "status": "Y",
       "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1986601",
@@ -629,6 +648,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] ●● 용인 죽전 57점이하 32강 2인 스카치대회  (총상금 210만원)- 잔여석 있습니다 - 대지당구클럽 \n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-07 12:25"
+    },
+    {
+      "id": "34",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990170",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990170",
+      "title": "[당구대회] 부천ABC당구클럽 53점이하 32강스카치대회",
+      "schedule": "",
+      "venue": "부천ABC당구클럽",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 부천ABC당구클럽 53점이하 32강스카치대회\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-07 13:56"
     }
   ]
 }

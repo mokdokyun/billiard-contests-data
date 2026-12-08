@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 38,
-  "updated_at": "2026-12-08 09:14:26",
+  "count": 39,
+  "updated_at": "2026-12-08 11:20:36",
   "data": [
     {
       "id": "5",
@@ -268,6 +268,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 동대문구 장안동 큐스코파크 장안 홍빌리어드 48점이하 갠빼이 2점제 48강 12월18일 야간대회\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-07 16:06"
+    },
+    {
+      "id": "39",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990562",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990562",
+      "title": "[당구대회] 제10회 큐스코파크 장안 홍빌리어드 48점이하 갠빼이 2점제 48강 12월 18일 야간대회",
+      "schedule": "12월 18일 야간대회",
+      "venue": "홍빌리어드",
+      "sido": "서울",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-18",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 제10회 큐스코파크 장안 홍빌리어드 48점이하 갠빼이 2점제 48강 12월 18일 야간대회\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-08 11:10"
     },
     {
       "id": "14",

@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 43,
-  "updated_at": "2026-12-08 20:31:46",
+  "count": 44,
+  "updated_at": "2026-12-08 22:20:36",
   "data": [
     {
       "id": "5",
@@ -458,6 +458,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 12월27일(일) 김포페리빌리어드클럽 23점 이하 3쿠션 개인전(2점제)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-07 13:57"
+    },
+    {
+      "id": "44",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990949",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990949",
+      "title": "제21회 시화 정왕 하이런당구클럽 50점이하 32강 야간 스카치대회(01/16) 토요일 21시부터~~",
+      "schedule": "2026.01.16(금)",
+      "venue": "하이런당구클럽",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-16",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 제21회 시화 정왕 하이런당구클럽 50점이하 32강 야간 스카치대회(01/16) 토요일 21시부터~~\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-08 22:14"
     },
     {
       "id": "3",

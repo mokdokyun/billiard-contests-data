@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 41,
-  "updated_at": "2026-12-08 15:20:37",
+  "count": 43,
+  "updated_at": "2026-12-08 18:20:35",
   "data": [
     {
       "id": "5",
@@ -154,6 +154,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 잔여자리 7자리 남았습니다 서둘러주세요 12월12일 토요일 야간9시경기 52점Kㅡ더블 갠빼이 32강대회 JMB배\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-06 21:19"
+    },
+    {
+      "id": "42",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990822",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990822",
+      "title": "[당구대회] 잔여자리 3자리 남았습니다 서둘러주세요 12월12일 토요일 야간9시경기 52점Kㅡ더블 갠빼이 32강대회 JMB배",
+      "schedule": "12월12일 토요일 야간9시경기 52점K",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-12",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 잔여자리 3자리 남았습니다 서둘러주세요 12월12일 토요일 야간9시경기 52점Kㅡ더블 갠빼이 32강대회 JMB배\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-08 18:03"
     },
     {
       "id": "30",
@@ -382,6 +401,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 12월 26일JMB배 24점이하 3쿠션당구대회 신청을 더 받겠습니다 //32강에서 48강으로 늘리겠습니닼(잔여자리12자리) 신청들하세요///강수에 따른 상금 은 올리겠습니다\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-06 21:18"
+    },
+    {
+      "id": "43",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990823",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990823",
+      "title": "[당구대회] 잔여자리8자리 12월 26일JMB배 24점이하 3쿠션당구대회 신청을 더 받겠습니다 //32강에서 48강으로 늘리겠습니다 신청들하세요///강수에 따른 상금 은 올리겠습니다상금최종변경합니다",
+      "schedule": "12월 26일JMB배 24점이하 3쿠션당구",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-26",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 잔여자리8자리 12월 26일JMB배 24점이하 3쿠션당구대회 신청을 더 받겠습니다 //32강에서 48강으로 늘리겠습니다 신청들하세요///강수에 따른 상금 은 올리겠습니다상금최종변경합니다\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-08 18:05"
     },
     {
       "id": "19",

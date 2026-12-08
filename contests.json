@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 39,
-  "updated_at": "2026-12-08 11:20:36",
+  "count": 40,
+  "updated_at": "2026-12-08 14:20:37",
   "data": [
     {
       "id": "5",
@@ -743,6 +743,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] ♡양산 KnB 당구클럽 올빼미 대회 공지♡\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-07 15:25"
+    },
+    {
+      "id": "40",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990658",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1990658",
+      "title": "[대회 공지] 2027 큐스코파크투어 스카치더블 참가신청 진행중",
+      "schedule": "",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 2027 큐스코파크투어 스카치더블 참가신청 진행중\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-08 13:45"
     }
   ]
 }

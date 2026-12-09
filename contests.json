@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 46,
-  "updated_at": "2026-12-09 16:24:26",
+  "count": 47,
+  "updated_at": "2026-12-09 17:20:36",
   "data": [
     {
       "id": "5",
@@ -876,6 +876,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 도봉구 마지막 1분 모십니다\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-09 09:32"
+    },
+    {
+      "id": "47",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1991332",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1991332",
+      "title": "[당구대회] [충청][대회]🟢🟡🟠천안 빅당구장 제1회 64강 개인전 개최(Remid)💖💖💖",
+      "schedule": "",
+      "venue": "빅당구장",
+      "sido": "충남",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] [충청][대회]🟢🟡🟠천안 빅당구장 제1회 64강 개인전 개최(Remid)💖💖💖\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-09 16:46"
     }
   ]
 }

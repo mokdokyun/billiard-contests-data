@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 47,
-  "updated_at": "2026-12-10 07:58:44",
+  "count": 48,
+  "updated_at": "2026-12-10 15:20:35",
   "data": [
     {
       "id": "5",
@@ -97,6 +97,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 인천까리뇨 25이하 12월11일 금요일 저녁 8시 잔여자리 4명 남았습니다 마지막 공지입니다\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-06 17:39"
+    },
+    {
+      "id": "48",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1991804",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1991804",
+      "title": "[당구대회] 12 월 11 일 금요일 ( 56강 잔여 2자리)큐스코파크 하남 (56강) 32점 이하 제로c 경기( 잔여 2자리)",
+      "schedule": "",
+      "venue": "",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-11",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] [당구대회] 12 월 11 일 금요일 ( 56강 잔여 2자리)큐스코파크 하남 (56강) 32점 이하 제로c 경기( 잔여 2자리)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-10 14:22"
     },
     {
       "id": "13",

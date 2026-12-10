@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 51,
-  "updated_at": "2026-12-11 00:20:39",
+  "count": 52,
+  "updated_at": "2026-12-11 08:20:36",
   "data": [
     {
       "id": "5",
@@ -363,6 +363,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 12월 19일 토 연수 DKB 캐롬클럽 54점 이하 스카치 1점제\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-07 16:29"
+    },
+    {
+      "id": "52",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1992111",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1992111",
+      "title": "[당구대회] ★★ 12월 20일 (일요일 오전 9시) ★★ 안산 24시 휴 캐롬클럽 ★★ 25점이하 (개인전/48강) 1점제 주간 3C 대회 ★★",
+      "schedule": "2026.12.20(일)",
+      "venue": "캐롬클럽",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-20",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] ★★ 12월 20일 (일요일 오전 9시) ★★ 안산 24시 휴 캐롬클럽 ★★ 25점이하 (개인전/48강) 1점제 주간 3C 대회 ★★\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-11 08:14"
     },
     {
       "id": "2",

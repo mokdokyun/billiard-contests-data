@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 53,
-  "updated_at": "2026-12-11 14:04:46",
+  "count": 54,
+  "updated_at": "2026-12-11 19:20:37",
   "data": [
     {
       "id": "5",
@@ -553,6 +553,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 12월 27일 칼새빌리아드 대림점 개인전 28점이하 3쿠션 개인전대회 (48강)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-11 08:11"
+    },
+    {
+      "id": "54",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1992463",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1992463",
+      "title": "[대회 공지] 12월27일 (일) 김포페리빌리어드클럽 23점이하 3쿠션대회 개인전(2점제)",
+      "schedule": "2026.12.27(일)",
+      "venue": "김포페리빌리어드클럽",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-27",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 12월27일 (일) 김포페리빌리어드클럽 23점이하 3쿠션대회 개인전(2점제)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-11 19:03"
     },
     {
       "id": "44",

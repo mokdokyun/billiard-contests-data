@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 58,
-  "updated_at": "2026-12-12 16:20:35",
+  "count": 60,
+  "updated_at": "2026-12-12 17:20:35",
   "data": [
     {
       "id": "5",
@@ -384,6 +384,25 @@
       "created_at": "2026-12-07 16:29"
     },
     {
+      "id": "59",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1992861",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1992861",
+      "title": "[당구대회] 😍😍😍[당구대회]  12월 19일 토요일 9시 28점이하 대회 (32강) 1점제 ㅡ식스캐롬클럽 🤗🤗🤗 올해 마지막 ㄱㄱ",
+      "schedule": "12월 19일 토요일 9시 28점이하 대회",
+      "venue": "ㅡ식스캐롬클럽",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-19",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 😍😍😍[당구대회]  12월 19일 토요일 9시 28점이하 대회 (32강) 1점제 ㅡ식스캐롬클럽 🤗🤗🤗 올해 마지막 ㄱㄱ\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-12 16:28"
+    },
+    {
       "id": "52",
       "status": "Y",
       "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1992111",
@@ -610,6 +629,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 12월27일 (일) 김포페리빌리어드클럽 23점이하 3쿠션 개인전대회 (2점제)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-12 16:12"
+    },
+    {
+      "id": "60",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1992873",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1992873",
+      "title": "[당구대회] 2027년 1월 3일(일) 김포페리빌리어드클럽 28점이하 3쿠션 개인전대회 (2점제)",
+      "schedule": "2026.01.03(토)",
+      "venue": "김포페리빌리어드클럽",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-03",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 2027년 1월 3일(일) 김포페리빌리어드클럽 28점이하 3쿠션 개인전대회 (2점제)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-12 16:42"
     },
     {
       "id": "44",

@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 54,
-  "updated_at": "2026-12-12 07:43:19",
+  "count": 55,
+  "updated_at": "2026-12-12 09:20:35",
   "data": [
     {
       "id": "5",
@@ -1028,6 +1028,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 포켓볼 왕초보자 모임 회원 모집\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-10 20:36"
+    },
+    {
+      "id": "55",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1992634",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1992634",
+      "title": "[당구대회] [충청][대회]🟢🟡🟠천안 빅당구장 제1회 64강 개인전 개최💖💖💖",
+      "schedule": "",
+      "venue": "빅당구장",
+      "sido": "충남",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] [충청][대회]🟢🟡🟠천안 빅당구장 제1회 64강 개인전 개최💖💖💖\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-12 08:24"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 56,
-  "updated_at": "2026-12-12 13:20:36",
+  "count": 57,
+  "updated_at": "2026-12-12 14:20:36",
   "data": [
     {
       "id": "5",
@@ -325,6 +325,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 제10회 큐스코파크 장안 홍빌리어드 48점이하 갠빼이 2점제 48강 12월 18일 야간대회\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-08 11:10"
+    },
+    {
+      "id": "57",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1992785",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1992785",
+      "title": "[당구대회] 12월18일 행신옵티머스 54점이하 스카치",
+      "schedule": "12월18일 행신옵티머스 54점이하 스카",
+      "venue": "",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-18",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 12월18일 행신옵티머스 54점이하 스카치\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-12 13:37"
     },
     {
       "id": "14",

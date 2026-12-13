@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 61,
-  "updated_at": "2026-12-13 13:59:03",
+  "count": 62,
+  "updated_at": "2026-12-13 22:20:37",
   "data": [
     {
       "id": "5",
@@ -648,6 +648,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 12월27일 (일) 김포페리빌리어드클럽 23점이하 3쿠션 개인전대회 (2점제)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-12 16:12"
+    },
+    {
+      "id": "62",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1993454",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1993454",
+      "title": "[당구대회] 12월27일 (일)   김포 페리빌리어드 클럽  23점이하 개인전 대회(2점제)",
+      "schedule": "2026.12.27(일)",
+      "venue": "페리빌리어드",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-27",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 12월27일 (일)   김포 페리빌리어드 클럽  23점이하 개인전 대회(2점제)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-13 21:25"
     },
     {
       "id": "60",

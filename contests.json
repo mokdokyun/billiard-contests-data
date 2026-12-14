@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 69,
-  "updated_at": "2026-12-14 19:20:46",
+  "count": 70,
+  "updated_at": "2026-12-15 00:20:36",
   "data": [
     {
       "id": "5",
@@ -363,6 +363,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 12월18일 행신옵티머스 54점이하 스카치대회\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-13 13:06"
+    },
+    {
+      "id": "70",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1994089",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1994089",
+      "title": "[당구대회] 12월18일 행신옵티54점이하 스카치 잔여2자리 남았습니다!!!",
+      "schedule": "12월18일 행신옵티54점이하 스카치 잔",
+      "venue": "",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-18",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 12월18일 행신옵티54점이하 스카치 잔여2자리 남았습니다!!!\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-15 00:12"
     },
     {
       "id": "14",

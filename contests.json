@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 66,
-  "updated_at": "2026-12-14 13:20:37",
+  "count": 67,
+  "updated_at": "2026-12-14 15:20:36",
   "data": [
     {
       "id": "5",
@@ -1256,6 +1256,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] ~제1회 행신 옵티머스 캐롬 54점이하 스카치 잔여10자리 남았습니다 ~\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-14 10:49"
+    },
+    {
+      "id": "67",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1993813",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1993813",
+      "title": "[대회 공지] 비트당구클럽 풀리그전 개최",
+      "schedule": "",
+      "venue": "비트당구클럽",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 비트당구클럽 풀리그전 개최\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-14 14:38"
     }
   ]
 }

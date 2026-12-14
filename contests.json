@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 63,
-  "updated_at": "2026-12-14 09:20:35",
+  "count": 65,
+  "updated_at": "2026-12-14 11:20:37",
   "data": [
     {
       "id": "5",
@@ -726,6 +726,25 @@
       "created_at": "2026-12-10 23:22"
     },
     {
+      "id": "65",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1993624",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1993624",
+      "title": "■ 1월 17일 제 13회 Y.K cue배 (인천CC클럽) 52점이하 32강 3C 스카치 대회 ■",
+      "schedule": "1월 17일 제 13회 Y.K cue배",
+      "venue": "인천CC클럽",
+      "sido": "인천",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-17",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] ■ 1월 17일 제 13회 Y.K cue배 (인천CC클럽) 52점이하 32강 3C 스카치 대회 ■\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-14 10:55"
+    },
+    {
       "id": "3",
       "status": "Y",
       "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1986601",
@@ -1199,6 +1218,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] ☆양산 KnB 26년 마지막 올빼미 대회공지☆\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-14 08:46"
+    },
+    {
+      "id": "64",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1993617",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1993617",
+      "title": "[당구대회] ~제1회 행신 옵티머스 캐롬 54점이하 스카치 잔여10자리 남았습니다 ~",
+      "schedule": "",
+      "venue": "",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] ~제1회 행신 옵티머스 캐롬 54점이하 스카치 잔여10자리 남았습니다 ~\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-14 10:49"
     }
   ]
 }

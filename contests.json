@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 73,
-  "updated_at": "2026-12-15 16:20:38",
+  "count": 74,
+  "updated_at": "2026-12-15 17:20:37",
   "data": [
     {
       "id": "5",
@@ -838,6 +838,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 2027 1월 16일 토요일 야간 9시 제 41회 JMB배 27점이하 3쿠션당구대회 32강 개최 합니다\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-14 18:23"
+    },
+    {
+      "id": "74",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1994454",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1994454",
+      "title": "제21회 시화 정왕 하이런당구클럽 50점이하 32강 야간 스카치대회(01/16) 21시 시작~~몇자리 안 남았어요~~",
+      "schedule": "2026.01.16(금)",
+      "venue": "하이런당구클럽",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-16",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 제21회 시화 정왕 하이런당구클럽 50점이하 32강 야간 스카치대회(01/16) 21시 시작~~몇자리 안 남았어요~~\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-15 16:53"
     },
     {
       "id": "65",

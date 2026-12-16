@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 77,
-  "updated_at": "2026-12-16 13:20:38",
+  "count": 78,
+  "updated_at": "2026-12-16 16:20:38",
   "data": [
     {
       "id": "5",
@@ -382,6 +382,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 12월18일 행신옵티54점이하 스카치 잔여2자리 남았습니다!!!\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-15 00:12"
+    },
+    {
+      "id": "78",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1994976",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1994976",
+      "title": "[당구대회] 제10회 큐스코파크 장안 홍빌리어드 48점이하 갠뺑 2점제 48강 12월 18일 야간대회",
+      "schedule": "12월 18일 야간대회",
+      "venue": "홍빌리어드",
+      "sido": "서울",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-18",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 제10회 큐스코파크 장안 홍빌리어드 48점이하 갠뺑 2점제 48강 12월 18일 야간대회\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-16 15:52"
     },
     {
       "id": "14",

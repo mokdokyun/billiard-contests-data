@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 75,
-  "updated_at": "2026-12-16 10:57:05",
+  "count": 77,
+  "updated_at": "2026-12-16 13:20:38",
   "data": [
     {
       "id": "5",
@@ -496,6 +496,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] ●● 용인 죽전 57점이하 32강 2인 스카치대회 12월 20일(일) 20시 - 대지당구클럽 \n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-14 12:56"
+    },
+    {
+      "id": "76",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1994870",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1994870",
+      "title": "[동호회시합] ●● 용인 죽전 57점이하 32강 2인 스카치대회 - 12월 20일 20시 - 대지당구클럽",
+      "schedule": "12월 20일 20시 - 대지당구클럽",
+      "venue": "대지당구클럽",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2026-12-20",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] ●● 용인 죽전 57점이하 32강 2인 스카치대회 - 12월 20일 20시 - 대지당구클럽 \n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-16 12:29"
     },
     {
       "id": "2",
@@ -1427,6 +1446,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 비트당구클럽 풀리그전 개최\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-14 14:38"
+    },
+    {
+      "id": "77",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1994891",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1994891",
+      "title": "[당구대회] 제3회 일산 캐롬파크 26점이하 3쿠션 개인전 대회 (28강)",
+      "schedule": "",
+      "venue": "",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 제3회 일산 캐롬파크 26점이하 3쿠션 개인전 대회 (28강)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-16 13:18"
     }
   ]
 }

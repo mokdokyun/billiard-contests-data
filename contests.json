@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 89,
-  "updated_at": "2026-12-21 09:03:47",
+  "count": 90,
+  "updated_at": "2026-12-21 14:21:21",
   "data": [
     {
       "id": "5",
@@ -1123,6 +1123,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] ■2027 대전당구시니어회장배 전국당구대회(2027년1월23일~24일)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-20 16:58"
+    },
+    {
+      "id": "90",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1997319",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1997319",
+      "title": "2027년 제 1 회 챔프Story 48점 단단 32강 (2점제)( 1월 24일 일요일 오전 9시)",
+      "schedule": "2026.01.24(토)",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-24",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 2027년 제 1 회 챔프Story 48점 단단 32강 (2점제)( 1월 24일 일요일 오전 9시)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-21 14:16"
     },
     {
       "id": "6",

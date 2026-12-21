@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 91,
-  "updated_at": "2026-12-21 21:20:39",
+  "count": 92,
+  "updated_at": "2026-12-21 22:20:38",
   "data": [
     {
       "id": "5",
@@ -1085,6 +1085,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 01월 22일 ☆야간☆안산 왕당구클럽 30점 이하 개인전 32강 입니다\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-17 17:59"
+    },
+    {
+      "id": "92",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1997569",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1997569",
+      "title": "[당구대회] 제1회 오딘배 55점이하 48강 스카치대회(1월22일 저녁8시)",
+      "schedule": "1월22일 저녁8시",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-22",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 제1회 오딘배 55점이하 48강 스카치대회(1월22일 저녁8시)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-21 21:32"
     },
     {
       "id": "1",

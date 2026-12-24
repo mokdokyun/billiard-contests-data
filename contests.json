@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 96,
-  "updated_at": "2026-12-24 17:06:14",
+  "count": 99,
+  "updated_at": "2026-12-24 20:20:42",
   "data": [
     {
       "id": "5",
@@ -1030,6 +1030,25 @@
       "created_at": "2026-12-23 17:11"
     },
     {
+      "id": "99",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999045",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999045",
+      "title": "[당구대회] 2027 1월 16일 토요일 야간 9시 제 41회 JMB배 27점이하 3쿠션당구대회 32강 개최 합니다 빠른진행",
+      "schedule": "1월 16일 토요일 야간 9시 제 41회",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-16",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 2027 1월 16일 토요일 야간 9시 제 41회 JMB배 27점이하 3쿠션당구대회 32강 개최 합니다 빠른진행\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-24 19:32"
+    },
+    {
       "id": "65",
       "status": "Y",
       "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1993624",
@@ -1239,6 +1258,25 @@
       "created_at": "2026-12-20 16:58"
     },
     {
+      "id": "98",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999041",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999041",
+      "title": "[당구대회] 제 42회 JMB배 54점이하 3쿠션 스카치 당구대회 1월23일 토요일 야간 9시경기 32강 총상금(경품및이용권) 3.800.000원상당 지급 빠른진행",
+      "schedule": "1월23일 토요일 야간 9시경기 32강",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-23",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 제 42회 JMB배 54점이하 3쿠션 스카치 당구대회 1월23일 토요일 야간 9시경기 32강 총상금(경품및이용권) 3.800.000원상당 지급 빠른진행\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-24 19:29"
+    },
+    {
       "id": "90",
       "status": "Y",
       "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1997319",
@@ -1256,6 +1294,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 2027년 제 1 회 챔프Story 48점 단단 32강 (2점제)( 1월 24일 일요일 오전 9시)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-21 14:16"
+    },
+    {
+      "id": "97",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999039",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999039",
+      "title": "[당구대회] 제43회 JMB배 52점이하 2인첼린지 3쿠션당구대회 32강 개최합니다1월29일 금요일 야간경기 총상금 2.150.000원상당 빠른진행",
+      "schedule": "1월29일 금요일 야간경기 총상금 2.",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-29",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 제43회 JMB배 52점이하 2인첼린지 3쿠션당구대회 32강 개최합니다1월29일 금요일 야간경기 총상금 2.150.000원상당 빠른진행\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-24 19:28"
     },
     {
       "id": "6",

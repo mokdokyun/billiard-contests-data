@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 99,
-  "updated_at": "2026-12-24 20:20:42",
+  "count": 100,
+  "updated_at": "2026-12-25 00:20:37",
   "data": [
     {
       "id": "5",
@@ -1313,6 +1313,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 제43회 JMB배 52점이하 2인첼린지 3쿠션당구대회 32강 개최합니다1월29일 금요일 야간경기 총상금 2.150.000원상당 빠른진행\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-24 19:28"
+    },
+    {
+      "id": "100",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999115",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999115",
+      "title": "2027년 제2회 부천챔프이야기 (15점~20점) 32강 대회( 1월 29일 금요일 오후 8시)",
+      "schedule": "2026.01.29(목)",
+      "venue": "",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-29",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 2027년 제2회 부천챔프이야기 (15점~20점) 32강 대회( 1월 29일 금요일 오후 8시)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-24 23:23"
     },
     {
       "id": "6",

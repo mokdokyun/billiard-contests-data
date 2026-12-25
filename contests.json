@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 101,
-  "updated_at": "2026-12-25 13:20:46",
+  "count": 102,
+  "updated_at": "2026-12-25 18:20:36",
   "data": [
     {
       "id": "5",
@@ -1921,6 +1921,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 제43회 JMB배 52점이하 2인첼린지 3쿠션당구대회 32강 개최합니다 총상금 2150000원상당 빠른진행\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-19 16:14"
+    },
+    {
+      "id": "102",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999425",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999425",
+      "title": "[대회 공지] D-3 2027 큐스코파크투어 스카치더블 참가신청 진행중",
+      "schedule": "",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] D-3 2027 큐스코파크투어 스카치더블 참가신청 진행중\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-25 18:18"
     }
   ]
 }

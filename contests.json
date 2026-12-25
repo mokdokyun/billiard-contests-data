@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 102,
-  "updated_at": "2026-12-25 18:44:15",
+  "count": 103,
+  "updated_at": "2026-12-25 20:20:44",
   "data": [
     {
       "id": "5",
@@ -895,6 +895,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] (인천)# 제 5회 엠파크배 스카치 52점이하(2점제) 32강대회# 1월 9일(토요일 저녁8시) # 핸디(40%)# 30 이닝 (제한)# 최저 남.여 18점#\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-17 14:50"
+    },
+    {
+      "id": "103",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999449",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999449",
+      "title": "[대회 공지] [당구대회]🔴🟡⚪ 시흥 배곧 58점 이하 32강 2인 스카치 대회｜1월 10일(일)｜🏆 우승 120만원 - 니즈빌리어즈",
+      "schedule": "2026.01.10(토)",
+      "venue": "",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-10",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] [당구대회]🔴🟡⚪ 시흥 배곧 58점 이하 32강 2인 스카치 대회｜1월 10일(일)｜🏆 우승 120만원 - 니즈빌리어즈\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-25 19:28"
     },
     {
       "id": "91",

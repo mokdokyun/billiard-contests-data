@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 104,
-  "updated_at": "2026-12-26 10:57:29",
+  "count": 105,
+  "updated_at": "2026-12-26 16:20:36",
   "data": [
     {
       "id": "5",
@@ -1978,6 +1978,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] D-3 2027 큐스코파크투어 스카치더블 참가신청 진행중\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-25 18:18"
+    },
+    {
+      "id": "105",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999798",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999798",
+      "title": "[당구대회] ㅁ당구매니아3C스카치52점64강ㅁ",
+      "schedule": "",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] ㅁ당구매니아3C스카치52점64강ㅁ\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-26 16:01"
     }
   ]
 }

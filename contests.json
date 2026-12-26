@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 103,
-  "updated_at": "2026-12-26 06:50:01",
+  "count": 104,
+  "updated_at": "2026-12-26 09:20:38",
   "data": [
     {
       "id": "5",
@@ -1237,6 +1237,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 🎁Merry christmas!🎁 안녕하세요! 욜당구클럽입니당. 2027년 1월 22일 저녁 8시 51점 32강 스카치 대회를 합니다~ 많은 관심과 참여 부탁드릴께용!!!!\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-25 12:35"
+    },
+    {
+      "id": "104",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999614",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1999614",
+      "title": "[대회 공지] (당구대회)01월 22일 ☆야간☆안산 왕당구클럽 30점 이하 개인전 32강 입니다",
+      "schedule": "2026.01.22(목)",
+      "venue": "왕당구클럽",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-22",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] (당구대회)01월 22일 ☆야간☆안산 왕당구클럽 30점 이하 개인전 32강 입니다\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-26 09:15"
     },
     {
       "id": "1",

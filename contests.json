@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 105,
-  "updated_at": "2026-12-27 04:51:11",
+  "count": 107,
+  "updated_at": "2026-12-27 05:20:57",
   "data": [
     {
       "id": "5",
@@ -1389,6 +1389,44 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 2027년 제2회 부천챔프이야기 (15점~20점) 32강 대회( 1월 29일 금요일 오후 8시)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-24 23:23"
+    },
+    {
+      "id": "107",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2000034",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2000034",
+      "title": "[당구대회] 1월 29일(금)🟪 ※ 제 9회 의정부 노블캐롬클럽 79점이하 3인팀 첼린지 대회 (32강) 2점제",
+      "schedule": "2026.01.29(목)",
+      "venue": "노블캐롬클럽",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-29",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 1월 29일(금)🟪 ※ 제 9회 의정부 노블캐롬클럽 79점이하 3인팀 첼린지 대회 (32강) 2점제\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-27 04:38"
+    },
+    {
+      "id": "106",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2000033",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2000033",
+      "title": "[당구대회] 1월 30일(토)🟧 ※ 인천 구월동 버호벤 캐롬클럽 103점이하 4인팀 첼린지 대회 (24강) 2점제",
+      "schedule": "2026.01.30(금)",
+      "venue": "캐롬클럽",
+      "sido": "인천",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-30",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 1월 30일(토)🟧 ※ 인천 구월동 버호벤 캐롬클럽 103점이하 4인팀 첼린지 대회 (24강) 2점제\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-27 04:38"
     },
     {
       "id": "6",

@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 111,
-  "updated_at": "2026-12-28 10:52:42",
+  "count": 114,
+  "updated_at": "2026-12-28 16:20:36",
   "data": [
     {
       "id": "5",
@@ -878,6 +878,25 @@
       "created_at": "2026-12-12 16:42"
     },
     {
+      "id": "112",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2000730",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2000730",
+      "title": "[당구대회] 2027년 1월 03일 (일) 김포페리빌리어드클럽 28점이하 3쿠션 개인전대회 (2점제) 현재 증강중,,,",
+      "schedule": "2026.01.03(토)",
+      "venue": "김포페리빌리어드클럽",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-03",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 2027년 1월 03일 (일) 김포페리빌리어드클럽 28점이하 3쿠션 개인전대회 (2점제) 현재 증강중,,,\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-28 15:41"
+    },
+    {
       "id": "80",
       "status": "Y",
       "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1995428",
@@ -1372,6 +1391,25 @@
       "created_at": "2026-12-24 19:29"
     },
     {
+      "id": "113",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2000747",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2000747",
+      "title": "[당구대회] DKB 캐롬클럽 46점 이하 스카치 32강 1월 23일 토 저녁 7시",
+      "schedule": "1월 23일 토 저녁 7시",
+      "venue": "캐롬클럽",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-23",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] DKB 캐롬클럽 46점 이하 스카치 32강 1월 23일 토 저녁 7시\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-28 16:09"
+    },
+    {
       "id": "90",
       "status": "Y",
       "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1997319",
@@ -1484,6 +1522,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] (빠른신청중)1월 30일(토)🟧 ※ 인천 구월동 버호벤 캐롬클럽 103점이하 4인팀 첼린지 대회 (24강) 2점제\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-28 08:04"
+    },
+    {
+      "id": "114",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2000750",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2000750",
+      "title": "[당구대회] 1월 30일 토 연수 DKB 캐롬클럽 50점 이하 스카치 2점제",
+      "schedule": "1월 30일 토 연수 DKB 캐롬클럽 5",
+      "venue": "캐롬클럽",
+      "sido": "인천",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-30",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 1월 30일 토 연수 DKB 캐롬클럽 50점 이하 스카치 2점제\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-28 16:13"
     },
     {
       "id": "6",

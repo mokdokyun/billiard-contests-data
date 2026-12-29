@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 119,
-  "updated_at": "2026-12-29 14:20:36",
+  "count": 121,
+  "updated_at": "2026-12-29 16:20:37",
   "data": [
     {
       "id": "5",
@@ -1106,6 +1106,25 @@
       "created_at": "2026-12-24 19:32"
     },
     {
+      "id": "120",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2001276",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2001276",
+      "title": "[당구대회] -1월16일- 일산 캐롬파크 26점이하 3쿠션 개인전 대회 (28강)",
+      "schedule": "1월16일- 일산 캐롬파크 26점이하",
+      "venue": "",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-16",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] -1월16일- 일산 캐롬파크 26점이하 3쿠션 개인전 대회 (28강)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-29 15:55"
+    },
+    {
       "id": "65",
       "status": "Y",
       "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/1993624",
@@ -1522,6 +1541,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 🔴🟡⚪ 시흥 배곧 저점자 당구대회｜1월 24일(일) 개최 - 매월 넷째 주 일요일 정기 개최 안내 🎉\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-29 13:37"
+    },
+    {
+      "id": "121",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2001277",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2001277",
+      "title": "[대회 공지] [대회 공지] 2027년 1월 24일(일) niz 빌리어즈배 46점 이하 32강 3C 스카치 대회 (매월 마지막 주 일요일 정기 개최)",
+      "schedule": "2026.01.24(토)",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-24",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] [대회 공지] 2027년 1월 24일(일) niz 빌리어즈배 46점 이하 32강 3C 스카치 대회 (매월 마지막 주 일요일 정기 개최)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-29 16:00"
     },
     {
       "id": "97",

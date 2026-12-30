@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 124,
-  "updated_at": "2026-12-30 17:52:33",
+  "count": 125,
+  "updated_at": "2026-12-30 19:20:53",
   "data": [
     {
       "id": "5",
@@ -1142,6 +1142,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] -1월16일- 일산 캐롬파크 26점이하 3쿠션 개인전 대회 (28강)\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-29 15:55"
+    },
+    {
+      "id": "125",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2001892",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2001892",
+      "title": "[당구대회] 2027 1월 16일 토요일 야간 9시 제 41회 JMB배 27점이하 3쿠션당구대회 32강 개최 합니다 빠른진행 상금 백만원상당",
+      "schedule": "1월 16일 토요일 야간 9시 제 41회",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-16",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 2027 1월 16일 토요일 야간 9시 제 41회 JMB배 27점이하 3쿠션당구대회 32강 개최 합니다 빠른진행 상금 백만원상당\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-30 18:24"
     },
     {
       "id": "65",

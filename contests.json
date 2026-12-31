@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 125,
-  "updated_at": "2026-12-31 07:36:49",
+  "count": 126,
+  "updated_at": "2026-12-31 10:20:36",
   "data": [
     {
       "id": "5",
@@ -933,6 +933,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] 2027년 1월 03일 (일) 김포페리빌리어드클럽 28점이하 3쿠션 개인전대회 (2점제) 최종 마감했습니다\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-29 22:00"
+    },
+    {
+      "id": "126",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2002106",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2002106",
+      "title": "[대회 공지] 🎊 신년맞이 🎉 1월 3일(일) 🏆니즈빌리어즈 배곧본점 본방 회원 32강 3C 스카치 대회 🏆 팀 합산 58점 이하",
+      "schedule": "2026.01.03(토)",
+      "venue": "",
+      "sido": "경기",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-03",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 🎊 신년맞이 🎉 1월 3일(일) 🏆니즈빌리어즈 배곧본점 본방 회원 32강 3C 스카치 대회 🏆 팀 합산 58점 이하\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-31 10:09"
     },
     {
       "id": "80",

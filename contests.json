@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 127,
-  "updated_at": "2026-12-31 12:17:42",
+  "count": 128,
+  "updated_at": "2026-12-31 14:20:40",
   "data": [
     {
       "id": "5",
@@ -990,6 +990,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] [당구대회]🔴🟡⚪ 시흥 배곧 58점 이하 32강 2인 스카치 대회｜1월 10일(일)｜🏆 우승 120만원 - 니즈빌리어즈\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-25 19:28"
+    },
+    {
+      "id": "128",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2002236",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2002236",
+      "title": "[당구대회] 제4회 더 평창 오대산 김치배 30점이하 27년 1월 10  일  일요일  오전 9시부터  정정 조항이 있어 글을  올림니다",
+      "schedule": "1월 10  일  일요일  오전 9시부",
+      "venue": "",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "all",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-10",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] 제4회 더 평창 오대산 김치배 30점이하 27년 1월 10  일  일요일  오전 9시부터  정정 조항이 있어 글을  올림니다 \n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2026-12-31 14:15"
     },
     {
       "id": "91",

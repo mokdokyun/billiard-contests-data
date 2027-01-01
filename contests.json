@@ -1,7 +1,7 @@
 {
   "status": "success",
-  "count": 128,
-  "updated_at": "2027-01-01 10:04:32",
+  "count": 129,
+  "updated_at": "2027-01-01 14:20:36",
   "data": [
     {
       "id": "5",
@@ -1503,6 +1503,25 @@
       "poster_url": "",
       "content": "[출처: 파두스 당구 커뮤니티] [동호회시합]1월 22일(금) 수내SBS 캐롬클럽 56점이하 야간 스카치 대회(52강) 우승상금 220만원\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
       "created_at": "2026-12-29 18:48"
+    },
+    {
+      "id": "129",
+      "status": "Y",
+      "naver_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2002624",
+      "apply_url": "https://m.cafe.naver.com/ca-fe/web/cafes/24485008/articles/2002624",
+      "title": "[당구대회] Happy New Year!! 1월22일 금요일 저녁 8시 32강 51점 스카치대회 많은 참여부탁드려요~\"욜당구클럽\"입니당!!",
+      "schedule": "1월22일 금요일 저녁 8시 32강 5",
+      "venue": "참여부탁드려요~\"욜당구클럽",
+      "sido": "",
+      "sigungu": "",
+      "game_type": "3c_big",
+      "min_handicap": null,
+      "max_handicap": null,
+      "entry_fee": "",
+      "start_date": "2027-01-22",
+      "poster_url": "",
+      "content": "[출처: 파두스 당구 커뮤니티] Happy New Year!! 1월22일 금요일 저녁 8시 32강 51점 스카치대회 많은 참여부탁드려요~\"욜당구클럽\"입니당!!\n세부 요강 및 최신 마감 여부는 원문 링크를 확인해 주세요.",
+      "created_at": "2027-01-01 13:53"
     },
     {
       "id": "1",
